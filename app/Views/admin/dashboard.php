@@ -1,0 +1,1 @@
+<h2>Admin Dashboard</h2><p><a href="/index.php/admin/tours">Manage Tours</a></p>
